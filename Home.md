@@ -15,3 +15,6 @@ Here is a selection of the provided functions:
 - and much more
 
 You can find screenshots and explanations in the Online-Help: https://github.com/davemeier82/easytournament/blob/master/app/help
+
+
+License: GPL v3 http://www.gnu.org/licenses/gpl-3.0.en.html
