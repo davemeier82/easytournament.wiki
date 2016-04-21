@@ -1,5 +1,7 @@
 EasyTournament is a Tournament manager which I started in my studies somewhen in 2006.
 
+Caution: The code is very old and done in my Java learing time.
+
 Since I do not have time to update it, I decided to put i here.
 
 Here is a selection of the provided functions:
